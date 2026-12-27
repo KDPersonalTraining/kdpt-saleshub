@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>KDPT Coaching Enquiry</title>
+<title>Get in shape for 2027 | KDPT Coaching Enquiry</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Enquire about online coaching or 1-2-1 personal training with Kyle Denny, KD Personal Training, Northampton.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://start.kdpersonaltraining.com/enquire">
-<meta property="og:title" content="Finally see results. Actually enjoy it. | KD Personal Training">
-<meta property="og:description" content="Answer four quick questions and I'll get back to you personally. Online, or in person in Northampton.">
+<meta property="og:title" content="Get in shape for 2027, without living in the gym | KD Personal Training">
+<meta property="og:description" content="Three sessions a week, a full body MOT to start and weekly check-ins. In person in Northampton or online. Four quick questions and I'll get back to you personally.">
 <meta property="og:image" content="https://start.kdpersonaltraining.com/images/enquire/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -134,6 +134,19 @@ h1 em { font-style: normal; color: var(--mint); }
 .notice { font-size: 12px; color: var(--muted); border: 1px dashed var(--line-strong); border-radius: 10px; padding: 10px 12px; margin-top: 16px; }
 .fail { font-size: 13px; color: var(--danger); margin-top: 14px; }
 
+/* ---------- included (ad follow-through) ---------- */
+.incl { list-style: none; margin: 22px 0 0; padding: 0; max-width: 480px; display: grid; gap: 12px; }
+.incl li { display: grid; grid-template-columns: 18px minmax(0,1fr); column-gap: 12px; font-size: 13.5px; line-height: 1.5; }
+.incl li::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--mint); margin-top: 7px; grid-row: span 2; justify-self: center; }
+.incl b { font-weight: 600; color: var(--cream); grid-column: 2; }
+.incl span { color: var(--muted); grid-column: 2; }
+.card { scroll-margin-top: max(12px, env(safe-area-inset-top, 0px)); }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding-bottom: clamp(48px, 7vw, 80px); margin-bottom: clamp(48px, 7vw, 80px); border-bottom: 1px solid var(--line); }
+.pair > div { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 24px; }
+.pair-name { font-family: var(--display); font-weight: 900; text-transform: uppercase; font-size: 28px; letter-spacing: -0.02em; margin: 0 0 6px; color: var(--mint); }
+.pair-line { margin: 0; font-size: 16px; }
+.pair-note { grid-column: 1 / -1; margin: 4px 0 0; font-family: var(--display); font-weight: 700; font-size: clamp(20px, 2.4vw, 28px); line-height: 1.2; letter-spacing: -0.01em; }
+
 /* ---------- proof ---------- */
 .proof { padding-block: clamp(72px, 10vw, 128px) 0; }
 .label { font-family: var(--display); font-weight: 700; font-size: 11px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--muted); margin: 0 0 28px; display: flex; align-items: center; gap: 12px; }
@@ -168,8 +181,8 @@ footer .wrap { padding-block: 28px 40px; border-top: 1px solid var(--line); disp
 
 @media (max-width: 940px) {
   .hero { grid-template-columns: minmax(0, 1fr); min-height: 0; }
-  .hero-photo { min-height: 0; aspect-ratio: 3 / 4; max-height: 680px; max-width: 100%; }
-  .hero-photo img { object-position: 64% 8%; }
+  .hero-photo { min-height: 0; aspect-ratio: auto; height: clamp(380px, 52svh, 480px); max-width: 100%; }
+  .hero-photo img { object-position: 64% 12%; }
   .hero-form { padding-block: 8px 24px; padding-left: var(--gut); padding-right: var(--gut-r); align-items: stretch; }
   .card { max-width: none; }
   .how-grid { grid-template-columns: minmax(0, 1fr); }
@@ -180,10 +193,14 @@ footer .wrap { padding-block: 28px 40px; border-top: 1px solid var(--line); disp
   .hero-top { padding-left: var(--gut); padding-right: var(--gut-r); }
   .hero-top span { display: none; }
   .hero-copy { padding-left: var(--gut); padding-right: var(--gut-r); padding-bottom: 24px; }
-  h1 { font-size: 42px; }
+  h1 { font-size: 34px; max-width: 13ch; }
+  .eb-more { display: none; }
+  .byline { margin-top: 12px; }
   .lede { font-size: 15px; margin-bottom: 20px; }
   .card { padding: 20px; border-radius: 18px; }
   .quotes { grid-template-columns: minmax(0, 1fr); }
+  .pair { grid-template-columns: minmax(0, 1fr); }
+  .lede-top { margin: 14px 0 14px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 </style>
@@ -201,14 +218,14 @@ footer .wrap { padding-block: 28px 40px; border-top: 1px solid var(--line); disp
       <span>KD Personal Training</span>
     </div>
     <div class="hero-copy">
-      <p class="eyebrow">Online coaching &amp; 1-2-1 PT</p>
-      <h1>Finally see results. <em>Actually enjoy it.</em></h1>
+      <p class="eyebrow">2027 starts here<span class="eb-more"> · In person or online</span></p>
+      <h1>Get in shape for 2027. <em>Without living in the gym.</em></h1>
       <p class="byline"><b>Kyle Denny</b> · Personal trainer, Northampton &amp; online</p>
     </div>
   </div>
 
   <div class="hero-form">
-    <p class="lede">New to the gym, stuck at a plateau, or just ready for something different? I'll give you a plan that gets results, teach you why it works, and make training something you look forward to. Four quick questions and <strong>I'll get back to you personally.</strong></p>
+    <p class="lede lede-top">You don't need six days a week or a diet that takes over your life. Four quick questions and <strong>I'll get back to you personally.</strong></p>
     <div class="card" id="start">
       <form id="enquiry" novalidate>
         <div class="card-top">
@@ -219,11 +236,22 @@ footer .wrap { padding-block: 28px 40px; border-top: 1px solid var(--line); disp
         <div id="stage" aria-live="polite"></div>
       </form>
     </div>
+    <ul class="incl" aria-label="Every package includes">
+      <li><b>Full body MOT</b><span>Body composition, measurements and a mobility test, so we know exactly where you're starting from.</span></li>
+      <li><b>3 sessions a week</b><span>A plan built around your life, in person at Trilogy Active or online.</span></li>
+      <li><b>Weekly check-ins</b><span>Someone in your corner keeping you accountable.</span></li>
+      <li><b>Food that fits your life</b><span>Simple nutrition you can actually stick to.</span></li>
+    </ul>
   </div>
 </section>
 
 <section class="proof">
   <div class="wrap">
+    <div class="pair">
+      <div><p class="pair-name">Kelly</p><p class="pair-line">Mum of two. Stuck trying to lose weight.</p></div>
+      <div><p class="pair-name">Liam</p><p class="pair-line">Had three PTs before me. Nothing worked.</p></div>
+      <p class="pair-note">Both started their year where you might be now. Imagine where you could be by July.</p>
+    </div>
     <p class="label">From clients</p>
     <figure class="pull">
       <blockquote>"My confidence in the gym was zero. Seven months on I've lost the weight I wanted to lose and <em>genuinely enjoy training for the first time in my life.</em>"</blockquote>
@@ -250,11 +278,12 @@ footer .wrap { padding-block: 28px 40px; border-top: 1px solid var(--line); disp
     </figure>
     <div>
       <p class="label">What happens next</p>
-      <h2>Your best shape starts with <em>knowing how.</em></h2>
+      <h2>Six months from now <em>starts today.</em></h2>
       <ol class="steps">
         <li><div><b>Send the form</b><span>Four questions, about 30 seconds.</span></div></li>
         <li><div><b>I message you</b><span>Personally, usually within 24 hours.</span></div></li>
-        <li><div><b>Free consultation</b><span>We talk through your goals and pick the right option. No pressure to sign up.</span></div></li>
+        <li><div><b>Free consultation</b><span>We talk through your goals and pick in person or online. No pressure to sign up.</span></div></li>
+        <li><div><b>Your full body MOT</b><span>We measure where you're starting from, then build your plan around it.</span></div></li>
       </ol>
       <a class="btn btn-primary btn-cta" href="#start">Start your enquiry</a>
     </div>
@@ -414,6 +443,20 @@ document.getElementById("enquiry").addEventListener("submit", e => {
   if (!STEPS[state.step].opts) submit();
 });
 render();
+
+/* Ad links end in #start: make sure the page lands on the form even after fonts and the photo load. */
+(function landOnForm() {
+  if (location.hash !== "#start") return;
+  const card = document.getElementById("start");
+  const go = () => {
+    const top = card.getBoundingClientRect().top;
+    if (top < 0 || top > window.innerHeight * 0.5) card.scrollIntoView({ block: "start" });
+  };
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  requestAnimationFrame(go);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(go);
+  window.addEventListener("load", go, { once: true });
+})();
 </script>
 
 </body>
