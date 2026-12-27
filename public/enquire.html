@@ -156,8 +156,11 @@ h1 em { font-style: normal; color: var(--mint); }
 .pull blockquote em { font-style: normal; color: var(--mint); }
 .who { margin-top: 20px; font-size: 13px; color: var(--muted); }
 .who b { color: var(--cream); font-weight: 500; }
-.quotes { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 64px); margin-top: clamp(48px, 7vw, 80px); padding-top: 32px; border-top: 1px solid var(--line); }
+.quotes { display: block; columns: 3 280px; column-gap: clamp(28px, 4vw, 56px); gap: 0; gap: clamp(28px, 5vw, 64px); margin-top: clamp(48px, 7vw, 80px); padding-top: 32px; border-top: 1px solid var(--line); }
 .quotes figure { margin: 0; min-width: 0; }
+.more-reviews { margin: 40px 0 0; font-size: 14px; }
+.more-reviews a { color: var(--mint); text-underline-offset: 3px; }
+.quotes figure { break-inside: avoid; margin: 0 0 40px; padding-top: 4px; }
 .quotes blockquote { margin: 0; font-size: 16px; line-height: 1.65; font-weight: 300; color: var(--cream); }
 
 /* ---------- how ---------- */
@@ -267,7 +270,28 @@ footer .wrap { padding-block: 28px 40px; border-top: 1px solid var(--line); disp
         <blockquote>"The weekly check-ins are what make this work for me. I've put on nearly 8kg of muscle over eight months and I've never felt stronger."</blockquote>
         <figcaption class="who"><b>Marcus</b> · Online coaching · 8 months</figcaption>
       </figure>
+      <figure>
+        <blockquote>"I’ve made more progress in the last few months than I did in the previous two years."</blockquote>
+        <figcaption class="who"><b>Richard E</b></figcaption>
+      </figure>
+      <figure>
+        <blockquote>"I tried two other PTs before Kyle and both felt like they were running through a script."</blockquote>
+        <figcaption class="who"><b>Ethan</b></figcaption>
+      </figure>
+      <figure>
+        <blockquote>"What I appreciate most is that Kyle treats you like an intelligent adult. He explains the why behind everything."</blockquote>
+        <figcaption class="who"><b>Hannah</b></figcaption>
+      </figure>
+      <figure>
+        <blockquote>"Kyle spoke to me and helped me get past my nerves and tackle some machines I've never seen before!"</blockquote>
+        <figcaption class="who"><b>Holly</b></figcaption>
+      </figure>
+      <figure>
+        <blockquote>"He showed me how to trust and challenge my body again, how to enjoy the process, and how to be kinder to myself."</blockquote>
+        <figcaption class="who"><b>Jordan N</b></figcaption>
+      </figure>
     </div>
+    <p class="more-reviews"><a href="https://yourpersonaltraininguk.co.uk/trainers/kyle-denny" target="_blank" rel="noopener">Read more reviews on Your Personal Training</a></p>
   </div>
 </section>
 
