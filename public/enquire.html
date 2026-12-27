@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://start.kdpersonaltraining.com/enquire">
 <meta property="og:title" content="Get in shape for 2027, without living in the gym | KD Personal Training">
-<meta property="og:description" content="Three sessions a week, a full body MOT to start and weekly check-ins. In person in Northampton or online. Four quick questions and I'll get back to you personally.">
+<meta property="og:description" content="Someone in your corner, a full body MOT to start and weekly check-ins. In person in Northampton or online. Four quick questions and I'll get back to you personally.">
 <meta property="og:image" content="https://start.kdpersonaltraining.com/images/enquire/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -135,34 +135,29 @@ h1 em { font-style: normal; color: var(--mint); }
 .fail { font-size: 13px; color: var(--danger); margin-top: 14px; }
 
 /* ---------- included (ad follow-through) ---------- */
-.incl { list-style: none; margin: 22px 0 0; padding: 0; max-width: 480px; display: grid; gap: 12px; }
+.incl-h { font-family: var(--display); font-weight: 700; font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--mint); margin: 28px 0 14px; }
+.incl { list-style: none; margin: 0; padding: 0; max-width: 480px; display: grid; gap: 12px; }
 .incl li { display: grid; grid-template-columns: 18px minmax(0,1fr); column-gap: 12px; font-size: 13.5px; line-height: 1.5; }
 .incl li::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--mint); margin-top: 7px; grid-row: span 2; justify-self: center; }
 .incl b { font-weight: 600; color: var(--cream); grid-column: 2; }
 .incl span { color: var(--muted); grid-column: 2; }
 .card { scroll-margin-top: max(12px, env(safe-area-inset-top, 0px)); }
-.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding-bottom: clamp(48px, 7vw, 80px); margin-bottom: clamp(48px, 7vw, 80px); border-bottom: 1px solid var(--line); }
-.pair > div { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 24px; }
-.pair-name { font-family: var(--display); font-weight: 900; text-transform: uppercase; font-size: 28px; letter-spacing: -0.02em; margin: 0 0 6px; color: var(--mint); }
-.pair-line { margin: 0; font-size: 16px; }
-.pair-quote { margin: 18px 0 0; padding-top: 18px; border-top: 1px solid var(--line); font-size: 17px; line-height: 1.6; font-weight: 400; color: var(--cream); }
-.pair-note { grid-column: 1 / -1; margin: 4px 0 0; font-family: var(--display); font-weight: 700; font-size: clamp(20px, 2.4vw, 28px); line-height: 1.2; letter-spacing: -0.01em; }
 
 /* ---------- proof ---------- */
 .proof { padding-block: clamp(72px, 10vw, 128px) 0; }
 .label { font-family: var(--display); font-weight: 700; font-size: 11px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--muted); margin: 0 0 28px; display: flex; align-items: center; gap: 12px; }
 .label::before { content: ""; width: 24px; height: 2px; background: var(--mint); }
-.pull { margin: 0; max-width: 980px; }
-.pull blockquote { margin: 0; font-family: var(--display); font-weight: 700; font-size: clamp(24px, 3.4vw, 42px); line-height: 1.18; letter-spacing: -0.02em; text-wrap: balance; }
-.pull blockquote em { font-style: normal; color: var(--mint); }
-.who { margin-top: 20px; font-size: 13px; color: var(--muted); }
-.who b { color: var(--cream); font-weight: 500; }
-.quotes { display: block; columns: 3 280px; column-gap: clamp(28px, 4vw, 56px); gap: 0; gap: clamp(28px, 5vw, 64px); margin-top: clamp(48px, 7vw, 80px); padding-top: 32px; border-top: 1px solid var(--line); }
-.quotes figure { margin: 0; min-width: 0; }
-.more-reviews { margin: 40px 0 0; font-size: 14px; }
+.proof-h { font-family: var(--display); font-weight: 900; text-transform: uppercase; font-size: clamp(30px, 3.8vw, 48px); line-height: 0.95; letter-spacing: -0.02em; margin: 0 0 clamp(32px, 4vw, 48px); max-width: 16ch; }
+.rv { margin: 0; break-inside: avoid; }
+.rv blockquote { margin: 0; font-size: 17px; line-height: 1.6; font-weight: 400; color: var(--cream); }
+.who { margin-top: 14px; font-size: 13px; color: var(--muted); }
+.who b { color: var(--cream); font-weight: 600; }
+.feature { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 20px; }
+.rv-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 28px; }
+.quotes { columns: 3 280px; column-gap: clamp(28px, 4vw, 56px); margin-top: clamp(40px, 6vw, 64px); padding-top: 32px; border-top: 1px solid var(--line); }
+.quotes .rv { margin-bottom: 36px; }
+.more-reviews { margin: 4px 0 0; font-size: 14px; }
 .more-reviews a { color: var(--mint); text-underline-offset: 3px; }
-.quotes figure { break-inside: avoid; margin: 0 0 40px; padding-top: 4px; }
-.quotes blockquote { margin: 0; font-size: 16px; line-height: 1.65; font-weight: 300; color: var(--cream); }
 
 /* ---------- how ---------- */
 .how-sec { padding-block: clamp(72px, 10vw, 128px); }
@@ -202,8 +197,6 @@ footer .wrap { padding-block: 28px 40px; border-top: 1px solid var(--line); disp
   .byline { margin-top: 12px; }
   .lede { font-size: 15px; margin-bottom: 20px; }
   .card { padding: 20px; border-radius: 18px; }
-  .quotes { grid-template-columns: minmax(0, 1fr); }
-  .pair { grid-template-columns: minmax(0, 1fr); }
   .lede-top { margin: 14px 0 14px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
@@ -240,57 +233,34 @@ footer .wrap { padding-block: 28px 40px; border-top: 1px solid var(--line); disp
         <div id="stage" aria-live="polite"></div>
       </form>
     </div>
+    <p class="incl-h">Every package includes</p>
     <ul class="incl" aria-label="Every package includes">
-      <li><b>Full body MOT</b><span>Body composition, measurements and a mobility test, so we know exactly where you're starting from.</span></li>
-      <li><b>3 sessions a week</b><span>A plan built around your life, in person at Trilogy Active or online.</span></li>
-      <li><b>Weekly check-ins</b><span>Someone in your corner keeping you accountable.</span></li>
-      <li><b>Food that fits your life</b><span>Simple nutrition you can actually stick to.</span></li>
+      <li><b>Someone in your corner</b><span>Accountability, motivation and help whenever you need it, so you never feel like you're doing this alone.</span></li>
+      <li><b>Full body MOT</b><span>Body measurements, a wellbeing check-in and a step-by-step breakdown of how you'll progress.</span></li>
+      <li><b>Weekly check-ins</b><span>We review your week and adjust your plan, so you stay on track.</span></li>
+      <li><b>Training built around your week</b><span>However many days you've got, in person at Trilogy Active or online.</span></li>
+      <li><b>Food that fits your life</b><span>No crash diets. Simple nutrition you can actually stick to.</span></li>
     </ul>
   </div>
 </section>
 
 <section class="proof">
   <div class="wrap">
-    <p class="label">Two of the people I coach</p>
-    <div class="pair">
-      <div><p class="pair-name">Kelly</p><p class="pair-line">Mum of two. Stuck trying to lose weight.</p><blockquote class="pair-quote">“I didn’t necessarily want a massive transformation, I just wanted to feel like me again. … I’ve lost weight, have so much more energy and actually feel good about myself again.”</blockquote></div>
-      <div><p class="pair-name">Liam</p><p class="pair-line">Had three PTs before me. Nothing worked.</p><blockquote class="pair-quote">“Kyle is the fourth PT I’ve had and the only one who’s actually made me feel confident going into a gym on my own. … Genuinely feel the best I have in years and wish I’d started with him sooner.”</blockquote></div>
-      <p class="pair-note">Different starting points, same approach. Imagine where you could be by July.</p>
+    <p class="label">From clients</p>
+    <h2 class="proof-h">Imagine where you could be in 6 months.</h2>
+    <div class="feature">
+      <figure class="rv rv-card"><blockquote>“I didn’t necessarily want a massive transformation, I just wanted to feel like me again. … I’ve lost weight, have so much more energy and actually feel good about myself again.”</blockquote><figcaption class="who"><b>Kelly</b> · Mum of two, stuck trying to lose weight</figcaption></figure>
+      <figure class="rv rv-card"><blockquote>“Kyle is the fourth PT I’ve had and the only one who’s actually made me feel confident going into a gym on my own. … Genuinely feel the best I have in years and wish I’d started with him sooner.”</blockquote><figcaption class="who"><b>Liam</b> · Had three PTs before, nothing worked</figcaption></figure>
     </div>
-    <p class="label">More from clients</p>
-    <figure class="pull">
-      <blockquote>"My confidence in the gym was zero. Seven months on I've lost the weight I wanted to lose and <em>genuinely enjoy training for the first time in my life.</em>"</blockquote>
-      <figcaption class="who"><b>Georgia</b> · 1-2-1 PT · 7 months</figcaption>
-    </figure>
     <div class="quotes">
-      <figure>
-        <blockquote>"What's different with Kyle is that he actually explains the reasoning behind everything, the training, the nutrition, all of it. Down 11kg and I've kept it off."</blockquote>
-        <figcaption class="who"><b>Sophie</b> · Online coaching · 6 months</figcaption>
-      </figure>
-      <figure>
-        <blockquote>"The weekly check-ins are what make this work for me. I've put on nearly 8kg of muscle over eight months and I've never felt stronger."</blockquote>
-        <figcaption class="who"><b>Marcus</b> · Online coaching · 8 months</figcaption>
-      </figure>
-      <figure>
-        <blockquote>"I’ve made more progress in the last few months than I did in the previous two years."</blockquote>
-        <figcaption class="who"><b>Richard E</b></figcaption>
-      </figure>
-      <figure>
-        <blockquote>"I tried two other PTs before Kyle and both felt like they were running through a script."</blockquote>
-        <figcaption class="who"><b>Ethan</b></figcaption>
-      </figure>
-      <figure>
-        <blockquote>"What I appreciate most is that Kyle treats you like an intelligent adult. He explains the why behind everything."</blockquote>
-        <figcaption class="who"><b>Hannah</b></figcaption>
-      </figure>
-      <figure>
-        <blockquote>"Kyle spoke to me and helped me get past my nerves and tackle some machines I've never seen before!"</blockquote>
-        <figcaption class="who"><b>Holly</b></figcaption>
-      </figure>
-      <figure>
-        <blockquote>"He showed me how to trust and challenge my body again, how to enjoy the process, and how to be kinder to myself."</blockquote>
-        <figcaption class="who"><b>Jordan N</b></figcaption>
-      </figure>
+      <figure class="rv"><blockquote>“My confidence in the gym was zero. Seven months on I’ve lost the weight I wanted to lose and genuinely enjoy training for the first time in my life.”</blockquote><figcaption class="who"><b>Georgia</b> · 1-2-1 PT · 7 months</figcaption></figure>
+      <figure class="rv"><blockquote>“What’s different with Kyle is that he actually explains the reasoning behind everything, the training, the nutrition, all of it. Down 11kg and I’ve kept it off.”</blockquote><figcaption class="who"><b>Sophie</b> · Online coaching · 6 months</figcaption></figure>
+      <figure class="rv"><blockquote>“The weekly check-ins are what make this work for me. I’ve put on nearly 8kg of muscle over eight months and I’ve never felt stronger.”</blockquote><figcaption class="who"><b>Marcus</b> · Online coaching · 8 months</figcaption></figure>
+      <figure class="rv"><blockquote>“I’ve made more progress in the last few months than I did in the previous two years.”</blockquote><figcaption class="who"><b>Richard E</b></figcaption></figure>
+      <figure class="rv"><blockquote>“I tried two other PTs before Kyle and both felt like they were running through a script.”</blockquote><figcaption class="who"><b>Ethan</b></figcaption></figure>
+      <figure class="rv"><blockquote>“What I appreciate most is that Kyle treats you like an intelligent adult. He explains the why behind everything.”</blockquote><figcaption class="who"><b>Hannah</b></figcaption></figure>
+      <figure class="rv"><blockquote>“Kyle spoke to me and helped me get past my nerves and tackle some machines I’ve never seen before!”</blockquote><figcaption class="who"><b>Holly</b></figcaption></figure>
+      <figure class="rv"><blockquote>“He showed me how to trust and challenge my body again, how to enjoy the process, and how to be kinder to myself.”</blockquote><figcaption class="who"><b>Jordan N</b></figcaption></figure>
     </div>
     <p class="more-reviews"><a href="https://yourpersonaltraininguk.co.uk/trainers/kyle-denny" target="_blank" rel="noopener">Read more reviews on Your Personal Training</a></p>
   </div>
@@ -309,7 +279,7 @@ footer .wrap { padding-block: 28px 40px; border-top: 1px solid var(--line); disp
         <li><div><b>Send the form</b><span>Four questions, about 30 seconds.</span></div></li>
         <li><div><b>I message you</b><span>Personally, usually within 24 hours.</span></div></li>
         <li><div><b>Free consultation</b><span>We talk through your goals and pick in person or online. No pressure to sign up.</span></div></li>
-        <li><div><b>Your full body MOT</b><span>We measure where you're starting from, then build your plan around it.</span></div></li>
+        <li><div><b>Your full body MOT</b><span>Measurements, a wellbeing check-in and a step-by-step plan of how you'll progress.</span></div></li>
       </ol>
       <a class="btn btn-primary btn-cta" href="#start">Start your enquiry</a>
     </div>
