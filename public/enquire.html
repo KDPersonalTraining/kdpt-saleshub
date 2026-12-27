@@ -143,10 +143,6 @@ h1 em { font-style: normal; color: var(--mint); }
 .card { scroll-margin-top: max(12px, env(safe-area-inset-top, 0px)); }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding-bottom: clamp(48px, 7vw, 80px); margin-bottom: clamp(48px, 7vw, 80px); border-bottom: 1px solid var(--line); }
 .pair > div { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 24px; }
-.pair-img { position: relative; margin: -24px -24px 20px; border-radius: var(--r) var(--r) 0 0; overflow: hidden; aspect-ratio: 8 / 7; background: #050706; }
-.pair-img img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; display: block; }
-.tag { position: absolute; bottom: 12px; font-size: 11px; font-weight: 600; letter-spacing: 0.04em; padding: 4px 10px; border-radius: 999px; background: rgba(11,15,13,0.8); color: var(--cream); }
-.tag-l { left: 12px; } .tag-r { left: calc(50% + 12px); background: var(--mint); color: var(--ink); }
 .pair-name { font-family: var(--display); font-weight: 900; text-transform: uppercase; font-size: 28px; letter-spacing: -0.02em; margin: 0 0 6px; color: var(--mint); }
 .pair-line { margin: 0; font-size: 16px; }
 .pair-note { grid-column: 1 / -1; margin: 4px 0 0; font-family: var(--display); font-weight: 700; font-size: clamp(20px, 2.4vw, 28px); line-height: 1.2; letter-spacing: -0.01em; }
@@ -253,8 +249,8 @@ footer .wrap { padding-block: 28px 40px; border-top: 1px solid var(--line); disp
   <div class="wrap">
     <p class="label">Two of the people I coach</p>
     <div class="pair">
-      <div><figure class="pair-img"><img src="/images/enquire/kelly.jpg" alt="Kelly before and after coaching" width="1000" height="880" loading="lazy"><span class="tag tag-l">Before</span><span class="tag tag-r">After</span></figure><p class="pair-name">Kelly</p><p class="pair-line">Mum of two. Stuck trying to lose weight.</p></div>
-      <div><figure class="pair-img"><img src="/images/enquire/liam.jpg" alt="Liam before and after coaching" width="995" height="1000" loading="lazy"><span class="tag tag-l">Before</span><span class="tag tag-r">After</span></figure><p class="pair-name">Liam</p><p class="pair-line">Had three PTs before me. Nothing worked.</p></div>
+      <div><p class="pair-name">Kelly</p><p class="pair-line">Mum of two. Stuck trying to lose weight.</p></div>
+      <div><p class="pair-name">Liam</p><p class="pair-line">Had three PTs before me. Nothing worked.</p></div>
       <p class="pair-note">Different starting points, same approach. Imagine where you could be by July.</p>
     </div>
     <p class="label">More from clients</p>
