@@ -42,6 +42,7 @@
 }
 * { box-sizing: border-box; }
 html, body { background: var(--ink); }
+html { scroll-behavior: smooth; }
 body { color: var(--cream); font-family: var(--body); font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
 a { color: inherit; }
 :focus-visible { outline: 2px solid var(--mint); outline-offset: 3px; border-radius: 6px; }
@@ -156,6 +157,8 @@ h1 em { font-style: normal; color: var(--mint); }
 .rv-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 28px; }
 .quotes { columns: 3 280px; column-gap: clamp(28px, 4vw, 56px); margin-top: clamp(40px, 6vw, 64px); padding-top: 32px; border-top: 1px solid var(--line); }
 .quotes .rv { margin-bottom: 36px; }
+.mid-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; margin-top: 28px; }
+.mid-cta span { font-size: 13px; color: var(--muted); }
 .more-reviews { margin: 4px 0 0; font-size: 14px; }
 .more-reviews a { color: var(--mint); text-underline-offset: 3px; }
 
@@ -252,6 +255,10 @@ footer .wrap { padding-block: 28px 40px; border-top: 1px solid var(--line); disp
       <figure class="rv rv-card"><blockquote>“I didn’t necessarily want a massive transformation, I just wanted to feel like me again. … I’ve lost weight, have so much more energy and actually feel good about myself again.”</blockquote><figcaption class="who"><b>Kelly</b> · Mum of two, stuck trying to lose weight</figcaption></figure>
       <figure class="rv rv-card"><blockquote>“Kyle is the fourth PT I’ve had and the only one who’s actually made me feel confident going into a gym on my own. … Genuinely feel the best I have in years and wish I’d started with him sooner.”</blockquote><figcaption class="who"><b>Liam</b> · Had three PTs before, nothing worked</figcaption></figure>
     </div>
+    <div class="mid-cta">
+      <a class="btn btn-primary btn-cta" href="#start">Enquire here</a>
+      <span>Four quick questions, about 30 seconds.</span>
+    </div>
     <div class="quotes">
       <figure class="rv"><blockquote>“My confidence in the gym was zero. Seven months on I’ve lost the weight I wanted to lose and genuinely enjoy training for the first time in my life.”</blockquote><figcaption class="who"><b>Georgia</b> · 1-2-1 PT · 7 months</figcaption></figure>
       <figure class="rv"><blockquote>“What’s different with Kyle is that he actually explains the reasoning behind everything, the training, the nutrition, all of it. Down 11kg and I’ve kept it off.”</blockquote><figcaption class="who"><b>Sophie</b> · Online coaching · 6 months</figcaption></figure>
@@ -274,7 +281,7 @@ footer .wrap { padding-block: 28px 40px; border-top: 1px solid var(--line); disp
     </figure>
     <div>
       <p class="label">What happens next</p>
-      <h2>Six months from now <em>starts today.</em></h2>
+      <h2>Here’s what <em>happens next.</em></h2>
       <ol class="steps">
         <li><div><b>Send the form</b><span>Four questions, about 30 seconds.</span></div></li>
         <li><div><b>I message you</b><span>Personally, usually within 24 hours.</span></div></li>
@@ -446,7 +453,7 @@ render();
   const card = document.getElementById("start");
   const go = () => {
     const top = card.getBoundingClientRect().top;
-    if (top < 0 || top > window.innerHeight * 0.5) card.scrollIntoView({ block: "start" });
+    if (top < 0 || top > window.innerHeight * 0.5) card.scrollIntoView({ block: "start", behavior: "instant" });
   };
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
   requestAnimationFrame(go);
